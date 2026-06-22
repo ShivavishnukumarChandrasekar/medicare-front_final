@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="220" viewBox="0 0 360 220">
+  <rect width="360" height="220" rx="12" fill="#fff"/>
+  <rect x="80" y="60" width="40" height="80" rx="8" fill="#22c55e"/>
+  <rect x="140" y="60" width="40" height="80" rx="8" fill="#10b981"/>
+  <rect x="200" y="60" width="40" height="80" rx="8" fill="#34d399"/>
+  <circle cx="260" cy="100" r="28" fill="#22c55e"/>
+  <text x="180" y="200" font-family="system-ui, -apple-system, Segoe UI, Roboto" font-size="16" text-anchor="middle" fill="#334155">Lab Reports</text>
+</svg>

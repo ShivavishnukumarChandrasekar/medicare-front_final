@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="120" viewBox="0 0 360 120">
+  <rect width="360" height="120" rx="12" fill="#fff"/>
+  <rect x="40" y="40" width="220" height="50" rx="8" fill="#ffedd5" stroke="#f97316"/>
+  <rect x="60" y="50" width="60" height="30" rx="4" fill="#ffffff"/>
+  <circle cx="90" cy="65" r="10" fill="#ef4444"/>
+  <rect x="180" y="50" width="30" height="30" rx="4" fill="#f97316"/>
+  <circle cx="80" cy="95" r="10" fill="#0f172a"/>
+  <circle cx="220" cy="95" r="10" fill="#0f172a"/>
+  <text x="280" y="78" font-family="system-ui, -apple-system, Segoe UI, Roboto" font-size="14" text-anchor="middle" fill="#334155">Emergency 24x7</text>
+</svg>
